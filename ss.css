@@ -1,0 +1,148 @@
+/* 🎬 ESTILO GENERAL */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: radial-gradient(circle at top, #1a1a1a, #000);
+  color: #fcfcfc;
+  margin: 0;
+  text-align: center;
+}
+
+/* 🎥 ENCABEZADOS */
+h1 {
+  background: linear-gradient(90deg, #345074, #284976);
+  color: rgb(0, 0, 0);
+  padding: 25px;
+  font-size: 2.5em;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.5);
+  font-family: 'Times New Roman', Times, serif;
+}
+
+h2 {
+  color: #12386d;
+  margin-top: 40px;
+  font-size: 1.8em;
+  text-shadow: 2px 2px 5px black;
+  font-family:'Times New Roman', Times, serif;
+}
+
+/* 🎞️ SECCIÓN CARTELERA */
+.cartelera {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 columnas fijas */
+  gap: 25px;
+  padding: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.pelicula {
+  background: rgba(255, 255, 255, 0.08);
+  border: 2px solid #12386d;
+  border-radius: 15px;
+  padding: 15px;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pelicula:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px #12386d;
+}
+
+.pelicula img {
+  width: 350px;
+  height: 500px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 2px solid #12386d;
+}
+
+.pelicula h3 {
+  color: #12386d;
+  margin: 10px 0 5px 0;
+  font-size: 1.3em;
+}
+
+.pelicula p {
+  font-size: 0.95em;
+  color: #ddd;
+  line-height: 1.4em;
+}
+
+/* 🍿 FORMULARIO */
+form {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(5px);
+  border: 2px solid #12386d;
+  display: inline-block;
+  padding: 25px 35px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(18, 56, 109, 0.3);
+  margin-top: 30px;
+}
+
+form label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+  color: #12386d;
+  text-align: left;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background: rgba(255, 255, 255, 0.2);
+  color: rgb(5, 5, 5);
+  font-size: 1em;
+}
+
+input[type="submit"], input[type="reset"] {
+  background: linear-gradient(90deg, #345074, #284976);
+  border: none;
+  color: 345074;
+  padding: 12px 25px;
+  border-radius: 10px;
+  margin: 15px 10px;
+  cursor: pointer;
+  font-size: 1em;
+  transition: 0.3s ease;
+}
+
+input[type="submit"]:hover, input[type="reset"]:hover {
+  background: #12386d;
+  color: #000;
+  transform: scale(1.05);
+}
+
+/* 🎟️ ENLACE */
+a {
+  display: inline-block;
+  color: #12386d;
+  text-decoration: none;
+  margin-top: 25px;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+a:hover {
+  color: #fff;
+  text-shadow: 0 0 10px #12386d;
+}
+
+/* 💫 SCROLLBAR PERSONALIZADO */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: #12386d;
+  border-radius: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #111;
+}
